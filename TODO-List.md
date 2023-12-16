@@ -16,10 +16,5 @@ Try other STT solutions
 Twitch notification
  - Prediction end not working
 
-Multiple Character Pipeline
- - Stream chatGPT responses through to each character in a list
- - Parallel process voice responses
- - Replay in order
-
 Twitch bot
  - Anything else?
