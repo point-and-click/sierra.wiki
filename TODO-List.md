@@ -1,3 +1,7 @@
+before v2 merge:
+ - animations
+ - pause subtitles
+
 Input controller:
  - Microphone input character icon
 
