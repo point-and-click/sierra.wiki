@@ -1,13 +1,11 @@
-Use https://pyglet.org/ instead of pygame
- - multiple windows
- - outlined text
-
 Input context
  - Microphone input character icon
  - Input queue
 
 Subtitles
  - Improve subtitle timing
+ - Fix formatting
+ - Outlined text
  - Merge Whisper solution with plain text?
  - Fix timing (pause, lag)
 
