@@ -1,5 +1,7 @@
-Input context
+Input controller:
  - Microphone input character icon
+
+Session context:
  - Input queue
 
 Subtitles
