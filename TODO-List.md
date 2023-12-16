@@ -1,5 +1,3 @@
-Improve subtitle timing
-
 Use https://pyglet.org/ instead of pygame
  - multiple windows
  - outlined text
@@ -9,6 +7,7 @@ Input context
  - Input queue
 
 Subtitles
+ - Improve subtitle timing
  - Merge Whisper solution with plain text?
  - Fix timing (pause, lag)
 
