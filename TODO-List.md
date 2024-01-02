@@ -1,6 +1,5 @@
-before v2 merge:
- - animations
- - pause subtitles
+BUG:
+ - Crash when not using voices.
 
 Input controller:
  - Microphone input character icon
