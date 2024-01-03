@@ -1,5 +1,6 @@
 BUG:
- - Crash when not using voices.
+ - Crash when not using voices
+ - Summary not working
 
 Input controller:
  - Microphone input character icon
