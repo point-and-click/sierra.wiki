@@ -5,7 +5,6 @@ Session context:
  - Input queue
 
 Subtitles
- - Improve subtitle timing
  - Merge Whisper solution with plain text?
  - Fix timing (pause, lag)
 
