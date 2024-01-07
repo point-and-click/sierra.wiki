@@ -6,8 +6,6 @@ Session context:
 
 Subtitles
  - Improve subtitle timing
- - Fix formatting
- - Outlined text
  - Merge Whisper solution with plain text?
  - Fix timing (pause, lag)
 
