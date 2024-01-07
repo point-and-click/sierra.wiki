@@ -5,7 +5,6 @@ Session context:
  - Input queue
 
 Subtitles
- - Merge Whisper solution with plain text?
  - Fix timing (pause, lag)
 
 Pause
