@@ -5,7 +5,7 @@ Session context:
  - Input queue
 
 Subtitles
- - Fix timing (pause, lag)
+ - Sync subtitles with audio chunk timing
 
 Pause
  - Button
